@@ -23,8 +23,8 @@ function Partners() {
             <p className="text-sm">Tanzania Cooperative Development Commission</p>
           </div>
           <div className="flex flex-col items-center">
-            <img src={require('../assets/Rotai.png')} alt="Rotai Company" className="h-24 object-contain mb-4" />
-            <p className="text-sm">Rotai Company LTD</p>
+            <img src={require('../assets/Abila.png')} alt="Rotai Company" className="h-24 object-contain mb-4" />
+            <p className="text-sm">Abila Communications LTD</p>
           </div>
         </div>
       </div>

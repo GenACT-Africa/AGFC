@@ -23,7 +23,7 @@ function Header() {
         {/* Logo */}
         <div className="flex items-center">
           <img src={Logo} alt="AGFC 2026" className="h-12 mr-4" />
-          <div className="text-2xl font-bold">AGFC 2026</div>
+          <div className="text-2xl font-bold">#AGFC2026</div>
         </div>
 
         {/* Desktop Navbar */}
