@@ -9,7 +9,7 @@ function Partners() {
 
         {/* Partners Description */}
         <p className="text-lg mb-8">
-          This conference is being hosted by the government of Tanzania, under the Ministry of Agriculture through the Tanzania Cooperative Development Commission (TCDC), in collaboration with Rotai Company LTD.
+          This conference is being hosted by the government of Tanzania, under the Ministry of Agriculture through the Tanzania Cooperative Development Commission (TCDC), in collaboration with Abila Communications LTD.
         </p>
 
         {/* Partner Logos */}
